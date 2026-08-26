@@ -1,16 +1,46 @@
-## Hi there 👋
+# Júlia Hartmann
+**`Full-Stack Developer`** 
 
-<!--
-**JuliaaHartmann/JuliaaHartmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Desenvolvedora em formação | Brasil 🇧🇷
+>
+> Atualmente, estou em transição de carreira para a área de tecnologia e cursando a [Academia do Programador](https://www.academiadoprogramador.net), aprimorando minhas habilidades em desenvolvimento full-stack por meio da construção de aplicações reais e projetos práticos.
 
-Here are some ideas to get you started:
+<hr>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Github Stats ───────────────────────────────────────────────────────────────────────────────────────── -->
+
+<p align="center">
+  <img 
+    src="https://github-stats-extended.vercel.app/api?username=JuliaaHartmann&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=rose_pine"
+  />
+  &nbsp;&nbsp;&nbsp;
+  <img 
+    width="420"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=JuliaaHartmann&layout=compact&langs_count=4&theme=rose_pine"
+  />
+</p> 
+
+<!-- Stack ───────────────────────────────────────────────────────────────────────────────────────── -->
+
+<p align="center">
+  <!-- Languages -->
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" alt="C#" title="C#" />
+ &nbsp;&nbsp;&nbsp;
+  <!-- Frontend -->
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" alt="HTML5" title="HTML5" />
+   &nbsp;&nbsp;&nbsp;
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" alt="CSS3" title="CSS3" />
+ &nbsp;&nbsp;&nbsp;
+  <!-- Backend -->
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" alt=".NET" title=".NET" />
+   &nbsp;&nbsp;&nbsp;
+  <img width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" />
+ &nbsp;&nbsp;&nbsp;
+  <!-- Databases -->
+  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" />
+   &nbsp;&nbsp;&nbsp;
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" title="PostgreSQL" />
+ &nbsp;&nbsp;&nbsp;
+  <!-- Tools -->
+  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" alt="Git" title="Git" />
+</p>
