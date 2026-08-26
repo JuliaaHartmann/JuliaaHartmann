@@ -11,6 +11,7 @@
 
 <p align="center">
   <img 
+     width="470"
     src="https://github-stats-extended.vercel.app/api?username=JuliaaHartmann&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=rose_pine"
   />
   &nbsp;&nbsp;&nbsp;
