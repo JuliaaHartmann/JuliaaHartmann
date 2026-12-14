@@ -1,6 +1,6 @@
 # Júlia Hartmann
 
-**`Full-Stack Developer | QA & Software Testing`**
+**`Full Stack Developer | QA & Software Testing`**
 
 > Profissional em transição de carreira para a área de tecnologia, com formação em Desenvolvimento Web Full Stack pela [Academia do Programador](https://www.academiadoprogramador.net) e em Qualidade de Software pela [Qazando Cursos](https://qazando.com.br/).
 
